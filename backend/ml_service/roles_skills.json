@@ -1,0 +1,192 @@
+{
+  "Software Development Engineer": {
+    "core": [
+      "Data Structures",
+      "Algorithms",
+      "Object-Oriented Design",
+      "Problem Solving",
+      "Complexity Analysis"
+    ],
+    "intermediate": [
+      "C++",
+      "Java",
+      "Python",
+      "Databases",
+      "REST APIs"
+    ],
+    "advanced": [
+      "System Design",
+      "Distributed Systems",
+      "Scalability",
+      "Fault Tolerance"
+    ]
+  },
+
+  "Full Stack Engineer": {
+    "core": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "Data Structures",
+      "Algorithms",
+      "SQL"
+    ],
+    "intermediate": [
+      "React",
+      "Node.js",
+      "REST APIs",
+      "Authentication",
+      "Databases"
+    ],
+    "advanced": [
+      "System Design",
+      "Scalability",
+      "Distributed Systems",
+      "Cloud Deployment"
+    ]
+  },
+
+  "Frontend Engineer": {
+    "core": [
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "intermediate": [
+      "React",
+      "Angular",
+      "TypeScript",
+      "UI Development"
+    ],
+    "advanced": [
+      "Performance Optimization",
+      "Accessibility",
+      "User-Centered Design"
+    ]
+  },
+
+  "Machine Learning Engineer": {
+    "core": [
+      "Python",
+      "Linear Algebra",
+      "Statistics",
+      "Data Structures",
+      "Algorithms"
+    ],
+    "intermediate": [
+      "Machine Learning",
+      "Scikit-learn",
+      "Data Preprocessing",
+      "Model Evaluation"
+    ],
+    "advanced": [
+      "Model Deployment",
+      "MLOps",
+      "Distributed Training",
+      "Performance Optimization"
+    ]
+  },
+
+  "Applied Scientist": {
+    "core": [
+      "Python",
+      "Statistics",
+      "Algorithms",
+      "Data Structures"
+    ],
+    "intermediate": [
+      "Machine Learning",
+      "Regression",
+      "Classification",
+      "Clustering",
+      "NLP"
+    ],
+    "advanced": [
+      "Experiment Design",
+      "Fairness in ML",
+      "Distributed Computing",
+      "Numerical Optimization"
+    ]
+  },
+
+  "Android Developer": {
+    "core": [
+      "Java",
+      "Kotlin",
+      "Object-Oriented Programming",
+      "Android SDK"
+    ],
+    "intermediate": [
+      "Android App Development",
+      "REST APIs",
+      "Mobile UI Design",
+      "SQLite"
+    ],
+    "advanced": [
+      "Performance Optimization",
+      "App Security",
+      "Jetpack Components",
+      "Scalable Mobile Architecture"
+    ]
+  },
+
+  "iOS Developer": {
+    "core": [
+      "Swift",
+      "Objective-C",
+      "Object-Oriented Programming"
+    ],
+    "intermediate": [
+      "iOS App Development",
+      "REST APIs",
+      "Mobile UI Design"
+    ],
+    "advanced": [
+      "Performance Optimization",
+      "Bluetooth",
+      "IoT Integration"
+    ]
+  },
+
+  "Product Manager": {
+    "core": [
+      "Problem Solving",
+      "Business Analysis",
+      "User Research",
+      "Communication"
+    ],
+    "intermediate": [
+      "Product Roadmapping",
+      "Metrics Definition",
+      "A/B Testing",
+      "Stakeholder Management"
+    ],
+    "advanced": [
+      "Data-Driven Decision Making",
+      "Experiment Design",
+      "Customer Segmentation",
+      "Product Strategy"
+    ]
+  },
+
+  "ML Systems Engineer": {
+    "core": [
+      "Python",
+      "C++",
+      "Algorithms",
+      "Data Structures"
+    ],
+    "intermediate": [
+      "Machine Learning",
+      "Compiler Design",
+      "Program Analysis",
+      "Parallel Computing"
+    ],
+    "advanced": [
+      "ML Compilers",
+      "AI Accelerators",
+      "High-Performance Computing",
+      "Automated Reasoning"
+    ]
+  }
+}

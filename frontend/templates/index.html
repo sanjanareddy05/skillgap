@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>SkillGap ✨</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="card">
+  <h1>SkillGap ✨</h1>
+  <p class="subtitle">Personalized Learning Path Generator</p>
+
+  <input id="skills" placeholder="Enter skills (comma separated)">
+  
+  <select id="role">
+    <option>Software Development Engineer</option>
+    <option>Full Stack Engineer</option>
+    <option>Frontend Engineer</option>
+    <option>Machine Learning Engineer</option>
+    <option>Android Developer</option>
+    <option>iOS Developer</option>
+    <option>Product Manager</option>
+    <option>Applied Scientist</option>
+  </select>
+
+  <button onclick="submitSkills()">Get Learning Path</button>
+</div>
+
+<div id="result"></div>
+
+<script>
+async function submitSkills() {
+  const skillsInput = document.getElementById("skills").value;
+  const role = document.getElementById("role").value;
+
+  // Basic validation
+  if (!skillsInput.trim()) {
+    document.getElementById("result").innerHTML =
+      "<div class='card'><h3>⚠️ Please enter at least one skill.</h3></div>";
+    return;
+  }
+
+  const response = await fetch("/api/recommend", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      skills: skillsInput.split(",").map(s => s.trim()),
+      role: role
+    })
+  });
+
+  // Handle backend errors
+  if (!response.ok) {
+    document.getElementById("result").innerHTML =
+      "<div class='card'><h3>⚠️ Something went wrong. Please try again.</h3></div>";
+    return;
+  }
+
+  const data = await response.json();
+
+  let html = `
+    <div class="card">
+      <h2>Your Learning Path 📊</h2>
+      <h3 class="overall">Overall Readiness: ${data.overall_match}%</h3>
+  `;
+
+  for (let level in data.breakdown) {
+    html += `
+      <div class="level">
+        <h4>${level.toUpperCase()}</h4>
+        <p>Match: ${data.breakdown[level].match}%</p>
+        <p>Missing Skills:</p>
+        <p class="skills">${data.breakdown[level].missing.join(", ") || "None 🎉"}</p>
+      </div>
+    `;
+  }
+
+  html += "</div>";
+  document.getElementById("result").innerHTML = html;
+}
+</script>
+
+</body>
+</html>
